@@ -11,7 +11,6 @@ Computer Science & Engineering student building practical **AI, Machine Learning
 | [**AI Based Food Detection**](https://github.com/pratik2716/ai-based-food-detection) | Computer Vision | `YOLOv11`, `Flask`, `OpenCV`, `SQLite` | Multi-item Indian dish & Kolhapuri farm vegetable detection with bilingual Marathi/English outputs & nutrition estimation | [![CI](https://github.com/pratik2716/ai-based-food-detection/actions/workflows/ci.yml/badge.svg)](https://github.com/pratik2716/ai-based-food-detection/actions/workflows/ci.yml) |
 | [**DiaPredict Pro**](https://github.com/pratik2716/diabetes-prediction) | Healthcare ML | `Random Forest`, `scikit-learn`, `Flask`, `SQLite` | Clinical diabetes risk assessment, guest-to-user evaluation migration, metabolic guidance & admin telemetry | [![CI](https://github.com/pratik2716/diabetes-prediction/actions/workflows/ci.yml/badge.svg)](https://github.com/pratik2716/diabetes-prediction/actions/workflows/ci.yml) |
 | [**Traffic Signal Recognition**](https://github.com/pratik2716/traffic-signal-recognition) | Classical ML & ITS | `HOG + HSV + LBP`, `RF / SVM / KNN`, `OpenCV`, `Flask` | Indian traffic signal & road sign recognition, OOD filtering & multi-junction signal controller | [![CI](https://github.com/pratik2716/traffic-signal-recognition/actions/workflows/ci.yml/badge.svg)](https://github.com/pratik2716/traffic-signal-recognition/actions/workflows/ci.yml) |
-| [**AKC Treasurer**](https://github.com/pratik2716/akc_treasurer) | Notebooks & Python | `Jupyter Notebook` | Project notebooks & quickstarts | — |
 
 ---
 
